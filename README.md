@@ -73,6 +73,35 @@ KISS Translator 會讀取倉庫預設分支根目錄的 `manifest.json`。
 
 ---
 
+## 讓反應更快（加速技巧）
+
+依影響大小排序：
+
+1. **開啟「聚合翻譯」**（最重要，整頁翻譯可快數倍）
+   - 位置：**服務配置 → 你的 1min.AI 實例 →「聚合翻譯」開關**。外掛實例預設是**關閉**的。
+   - 關閉時：KISS Translator 每個段落各發一次 HTTP 請求；60 段就是 60 次往返，還可能撞到 1min.AI 每分鐘 60 次請求的限流。
+   - 開啟後：宿主會把段落合併成批次（預設每次最多 20 段、10,000 字元、等待 400ms 湊批），60 段只需約 3 次請求。外掛內建的「聚合翻譯」JSON 提示詞已為批次最佳化。
+2. **保持「流式輸出」開啟**（預設開啟）。可較早收到資料、降低長回應逾時風險。
+   - 進階：KISS Translator 對插件實例預設不顯示未完成的串流文字（`streamRenderMode` 為 `disabled`，且插件實例介面沒有這個選項）。若想在網頁上邊收邊看譯文，可在設定的備份 JSON 中把該實例的 `"streamRenderMode"` 改為 `"realtime"` 後匯入（非必要，請先備份設定）。
+3. **改用非推理的輕量模型**。`gpt-5*`、`gpt-6-astra`/`gpt-6-sol`、`o3*`、DeepSeek、GLM、Kimi 等預設可能先思考再回答，首字延遲高出許多；翻譯請用 `qwen3.7-flash`、`qwen3.8-flash`、`gpt-6-luna`、`gpt-4o-mini`、`gpt-4.1-mini`、`mistral-small-latest` 這類模型。`qwen3.7-flash` 免費，但免費池在尖峰時段可能較慢或觸發限流，若覺得慢可改 `qwen3.8-flash` 或 `gpt-6-luna`。
+4. **關閉「智慧上下文」**（若翻譯場景不需要）。啟用後批次並行數會被固定為 1（依序執行）且每段都多帶上下文 token，整頁翻譯會變慢。
+5. **全域設定微調**（設定 → 一般設定）：「翻譯間隔時間」預設 100ms，可降到約 1–20ms；「最小翻譯字元數」可調高一點，跳過導覽列等短字串以減少請求數。
+6. **需要整頁時用「立即全部翻譯」**（右鍵選單／浮動按鈕選單），不必等滾動觸發才開始翻。
+7. **避開限流**：OpenAI 相容端點文件載明每使用者每分鐘 60 次請求，短時間大量逐段請求會遇到 429 反而更慢；開啟「聚合翻譯」把多段合併是一次解決請求數與限流最有效的做法。
+
+### 用你的 API Key 實測哪個模型最快
+
+專案附了一支 benchmark 腳本，會用**與外掛相同的批次提示詞、6 段文字、串流模式**呼叫各模型，量測 TTFT（首個譯文 token 的時間）與總完成時間，並檢查回傳 JSON 是否合法：
+
+```sh
+cd kiss-translator-plugin-onemin-ai
+ONEMIN_API_KEY=sk-... node scripts/benchmark.mjs --runs 3
+```
+
+- 預設測試 `qwen3.7-flash`、`qwen3.8-flash`、`gpt-6-luna`、`gpt-4o-mini`、`gpt-4.1-mini`、`glm-5.3-flash`、`deepseek-flash`、`mistral-small-latest`、`open-mistral-nemo`。
+- 可用 `--models a,b,c` 自訂清單、`--runs N` 調整次數、`--gap MS` 調整請求間隔（預設 600ms 以免撞限速）、`--to en` 改目標語言。
+- 請在**與 KISS Translator 相同的網路環境**執行；把排名最前的模型填入實例的「文字模型」欄位即可（不同時段結果可能不同，建議隔一陣子再測一次）。
+
 ## 設定欄位
 
 | 欄位 | 類型 | 預設值 | 說明 |
@@ -233,6 +262,7 @@ npm run check
 ├── package.json
 ├── scripts/
 │   ├── build.mjs            # 由 src/ 產生 manifest.json（支援 --check）
+│   ├── benchmark.mjs        # 用你的 API Key 實測各模型延遲（TTFT／總時間）
 │   └── make-icon.py         # 產生 src/assets/icon.png（開發用）
 ├── src/                     # 原始碼
 │   ├── manifest.json        # 插件 Manifest（icon 為路徑、rules 以 entry 引用）
