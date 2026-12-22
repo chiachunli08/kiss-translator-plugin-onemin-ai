@@ -1,0 +1,15 @@
+{
+  "name": "kiss-translator-plugin-onemin-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "1min.AI 的 KISS Translator 介面外掛（純宣告式單檔 manifest.json）",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node --test tests/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

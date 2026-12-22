@@ -1,0 +1,664 @@
+{
+  "id": "onemin-ai",
+  "name": "1min.AI",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "freeTier": "quota-limited",
+  "icon": {
+    "data": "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",
+    "mimeType": "image/png"
+  },
+  "description": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
+  "descriptionI18n": {
+    "zh_TW": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
+    "zh": "1min.AI 免费 AI 翻译：通过 1min.AI 的 OpenAI 兼容端点，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文本模型进行网页双语翻译、对话、AI 词典与字幕断句，支持批量与流式输出。不支持图片输入。\n\n**快速开始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 注册并创建 API Key。\n2. 创建服务实例，填入 API Key 并保存（默认模型 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型列表](https://api.1min.ai/openai/v1/models) 为准。",
+    "en": "1min.AI free AI translation: uses the 1min.AI OpenAI-compatible endpoint with text models from OpenAI GPT, DeepSeek, Qwen, GLM, Mistral and Kimi for bilingual webpage translation, chat, AI dictionary and subtitle segmentation, with batch and streaming support. Image input is not supported.\n\n**Quick start**\n1. Sign up at [app.1min.ai](https://app.1min.ai/) and create an API key.\n2. Add a service instance, paste the API key and save (default model: gpt-4.1-mini).\n3. Check [available models](https://api.1min.ai/openai/v1/models) for the current catalog.",
+    "ja": "1min.AI の無料 AI 翻訳：1min.AI の OpenAI 互換エンドポイントを使い、GPT・DeepSeek・Qwen・GLM・Mistral・Kimi などのテキストモデルでWebページの対訳、チャット、AI 辞書、字幕分割を行います。一括翻訳とストリーミングに対応。画像入力には非対応です。\n\n**クイックスタート**\n1. [app.1min.ai](https://app.1min.ai/) で登録し API キーを作成します。\n2. サービスインスタンスを作成し、API キーを入力して保存します（既定モデル: gpt-4.1-mini）。\n3. 利用可能なモデルは [1min.AI モデル一覧](https://api.1min.ai/openai/v1/models) で確認してください。",
+    "ko": "1min.AI 무료 AI 번역: 1min.AI의 OpenAI 호환 엔드포인트로 GPT, DeepSeek, Qwen, GLM, Mistral, Kimi 등 텍스트 모델을 사용해 웹페이지 이중 언어 번역, 채팅, AI 사전, 자막 분할을 지원합니다. 일괄 번역과 스트리밍을 지원하며 이미지 입력은 지원하지 않습니다.\n\n**빠른 시작**\n1. [app.1min.ai](https://app.1min.ai/)에서 가입하고 API 키를 만드세요.\n2. 서비스 인스턴스를 추가하고 API 키를 입력한 뒤 저장하세요(기본 모델: gpt-4.1-mini).\n3. 사용 가능한 모델은 [1min.AI 모델 목록](https://api.1min.ai/openai/v1/models)에서 확인하세요.",
+    "tr": "1min.AI ücretsiz AI çeviri: 1min.AI'nin OpenAI uyumlu uç noktasıyla GPT, DeepSeek, Qwen, GLM, Mistral ve Kimi metin modellerini kullanarak çift dilli web sayfası çevirisi, sohbet, AI sözlük ve altyazı bölümleme sunar. Toplu çeviri ve akış desteklenir; görsel girişi desteklenmez.\n\n**Hızlı başlangıç**\n1. [app.1min.ai](https://app.1min.ai/) adresinde kaydolun ve bir API anahtarı oluşturun.\n2. Servis örneği ekleyin, API anahtarını yapıştırıp kaydedin (varsayılan model: gpt-4.1-mini).\n3. Güncel model listesi için [1min.AI modelleri](https://api.1min.ai/openai/v1/models) sayfasına bakın.",
+    "vi": "1min.AI dịch AI miễn phí: dùng endpoint tương thích OpenAI của 1min.AI với các mô hình văn bản GPT, DeepSeek, Qwen, GLM, Mistral, Kimi để dịch song ngữ trang web, trò chuyện, từ điển AI và tách phụ đề; hỗ trợ dịch hàng loạt và truyền phát. Không hỗ trợ đầu vào hình ảnh.\n\n**Bắt đầu nhanh**\n1. Đăng ký tại [app.1min.ai](https://app.1min.ai/) và tạo khóa API.\n2. Thêm phiên bản dịch vụ, dán khóa API và lưu (mô hình mặc định: gpt-4.1-mini).\n3. Xem [danh sách mô hình 1min.AI](https://api.1min.ai/openai/v1/models) để biết mô hình khả dụng.",
+    "ru": "Бесплатный AI-перевод 1min.AI: использует OpenAI-совместимый эндпоинт 1min.AI и текстовые модели GPT, DeepSeek, Qwen, GLM, Mistral, Kimi для двуязычного перевода веб-страниц, чата, AI-словаря и сегментации субтитров. Поддерживаются пакетный перевод и потоковый вывод; ввод изображений не поддерживается.\n\n**Быстрый старт**\n1. Зарегистрируйтесь на [app.1min.ai](https://app.1min.ai/) и создайте API-ключ.\n2. Добавьте экземпляр сервиса, вставьте API-ключ и сохраните (модель по умолчанию: gpt-4.1-mini).\n3. Актуальный список моделей смотрите на [странице моделей 1min.AI](https://api.1min.ai/openai/v1/models)."
+  },
+  "nameI18n": {
+    "zh": "1min.AI",
+    "en": "1min.AI",
+    "zh_TW": "1min.AI",
+    "ja": "1min.AI",
+    "ko": "1min.AI",
+    "tr": "1min.AI",
+    "vi": "1min.AI",
+    "ru": "1min.AI"
+  },
+  "permissions": {
+    "network": [
+      "https://api.1min.ai"
+    ],
+    "endpointFields": [
+      "baseUrl"
+    ]
+  },
+  "sharedSettings": [
+    {
+      "key": "baseUrl",
+      "label": "API 基礎位址（含 /openai/v1）",
+      "type": "text",
+      "defaultValue": "https://api.1min.ai/openai/v1",
+      "required": true,
+      "helpText": "預設為 https://api.1min.ai/openai/v1；請填到 /v1 為止，不要填完整的 /chat/completions。",
+      "helpTextI18n": {
+        "zh_TW": "預設為 https://api.1min.ai/openai/v1；請填到 /v1 為止，不要填完整的 /chat/completions。",
+        "zh": "默认为 https://api.1min.ai/openai/v1；请填到 /v1 为止，不要填完整的 /chat/completions。",
+        "en": "Default: https://api.1min.ai/openai/v1. Stop at /v1; do not include /chat/completions.",
+        "ja": "既定値は https://api.1min.ai/openai/v1 です。/v1 までを入力し、/chat/completions は含めないでください。",
+        "ko": "기본값은 https://api.1min.ai/openai/v1입니다. /v1까지만 입력하고 /chat/completions는 포함하지 마세요.",
+        "tr": "Varsayılan: https://api.1min.ai/openai/v1. /v1'de bırakın; /chat/completions eklemeyin.",
+        "vi": "Mặc định: https://api.1min.ai/openai/v1. Chỉ nhập đến /v1, không thêm /chat/completions.",
+        "ru": "По умолчанию: https://api.1min.ai/openai/v1. Указывайте до /v1, без /chat/completions."
+      },
+      "labelI18n": {
+        "zh_TW": "API 基礎位址（含 /openai/v1）",
+        "zh": "API 基础地址（含 /openai/v1）",
+        "en": "API base URL (including /openai/v1)",
+        "ja": "APIベースURL（/openai/v1を含む）",
+        "ko": "API 기본 URL (/openai/v1 포함)",
+        "tr": "API temel URL'si (/openai/v1 dahil)",
+        "vi": "URL gốc API (gồm /openai/v1)",
+        "ru": "Базовый URL API (включая /openai/v1)"
+      }
+    },
+    {
+      "key": "apiKey",
+      "label": "1min.AI API Key",
+      "type": "password",
+      "isSecret": true,
+      "required": true,
+      "helpText": "在 app.1min.ai 註冊後，於帳號設定建立 API Key。金鑰只以密文保存於本機，並作為 Bearer 權杖送往 api.1min.ai。",
+      "helpTextI18n": {
+        "zh_TW": "在 app.1min.ai 註冊後，於帳號設定建立 API Key。金鑰只以密文保存於本機，並作為 Bearer 權杖送往 api.1min.ai。",
+        "zh": "在 app.1min.ai 注册后，于账号设置创建 API Key。密钥仅以密文保存于本机，并作为 Bearer 令牌发送至 api.1min.ai。",
+        "en": "Sign up at app.1min.ai and create an API key in your account settings. The key is stored locally as a secret and sent as a Bearer token to api.1min.ai.",
+        "ja": "app.1min.ai で登録後、アカウント設定で API キーを作成します。キーはローカルに秘密情報として保存され、Bearer トークンとして api.1min.ai に送信されます。",
+        "ko": "app.1min.ai에서 가입한 뒤 계정 설정에서 API 키를 만드세요. 키는 로컬에 비밀로 저장되며 Bearer 토큰으로 api.1min.ai에 전송됩니다.",
+        "tr": "app.1min.ai'de kaydolun ve hesap ayarlarınızdan API anahtarı oluşturun. Anahtar yerelde gizli olarak saklanır ve api.1min.ai'ye Bearer belirteci olarak gönderilir.",
+        "vi": "Đăng ký tại app.1min.ai và tạo khóa API trong phần cài đặt tài khoản. Khóa được lưu cục bộ dưới dạng bí mật và gửi làm Bearer token đến api.1min.ai.",
+        "ru": "Зарегистрируйтесь на app.1min.ai и создайте API-ключ в настройках аккаунта. Ключ хранится локально как секрет и отправляется на api.1min.ai как Bearer-токен."
+      },
+      "labelI18n": {
+        "zh_TW": "1min.AI API Key",
+        "zh": "1min.AI API Key",
+        "en": "1min.AI API Key",
+        "ja": "1min.AI APIキー",
+        "ko": "1min.AI API 키",
+        "tr": "1min.AI API Anahtarı",
+        "vi": "Khóa API 1min.AI",
+        "ru": "API-ключ 1min.AI"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "chat-completions",
+      "name": "對話與翻譯（LLM）",
+      "nameI18n": {
+        "zh_TW": "對話與翻譯（LLM）",
+        "zh": "对话与翻译（LLM）",
+        "en": "Chat and Translation (LLM)",
+        "ja": "チャットと翻訳（LLM）",
+        "ko": "채팅 및 번역 (LLM)",
+        "tr": "Sohbet ve Çeviri (LLM)",
+        "vi": "Trò chuyện và dịch (LLM)",
+        "ru": "Чат и перевод (LLM)"
+      },
+      "implementation": {
+        "kind": "declarative",
+        "rules": {
+          "format": "protocol",
+          "handlers": {
+            "chat": {
+              "protocol": "openai-chat-completions",
+              "task": "chat",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                }
+              }
+            },
+            "translate": {
+              "protocol": "openai-chat-completions",
+              "task": "translate",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "temperature": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "startsWith": [
+                        "gpt-3.5",
+                        "gpt-4",
+                        "qwen",
+                        "mistral",
+                        "magistral",
+                        "ministral",
+                        "open-mistral",
+                        "meta/muse"
+                      ],
+                      "caseInsensitive": true
+                    },
+                    "then": {
+                      "$ref": "config.translationTemperature",
+                      "omitIfEmpty": true
+                    }
+                  }
+                }
+              }
+            },
+            "dictionary": {
+              "protocol": "openai-chat-completions",
+              "task": "dictionary",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                }
+              }
+            },
+            "segmentSubtitle": {
+              "protocol": "openai-chat-completions",
+              "task": "segmentSubtitle",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "capabilities": {
+        "chat": {
+          "handler": "chat",
+          "inputModalities": [
+            "text"
+          ],
+          "outputModes": [
+            "complete",
+            "stream"
+          ]
+        },
+        "translate": {
+          "handler": "translate",
+          "batch": {
+            "supported": true
+          },
+          "outputModes": [
+            "complete",
+            "stream"
+          ]
+        },
+        "dictionary": {
+          "handler": "dictionary",
+          "outputModes": [
+            "complete",
+            "stream"
+          ]
+        },
+        "segmentSubtitle": {
+          "handler": "segmentSubtitle",
+          "outputModes": [
+            "complete"
+          ]
+        }
+      },
+      "settings": [
+        {
+          "key": "model",
+          "label": "文字模型",
+          "type": "text",
+          "required": true,
+          "defaultValue": "gpt-4.1-mini",
+          "helpText": "預設 gpt-4.1-mini。清單依 1min.AI 文件整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
+          "helpTextI18n": {
+            "zh_TW": "預設 gpt-4.1-mini。清單依 1min.AI 文件整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
+            "zh": "默认 gpt-4.1-mini。列表依据 1min.AI 文档整理，实际可用模型以 /openai/v1/models 为准；也可直接输入自定义模型 ID。",
+            "en": "Default: gpt-4.1-mini. The list follows 1min.AI docs; /openai/v1/models is authoritative. You can also enter a custom model ID.",
+            "ja": "既定は gpt-4.1-mini。一覧は 1min.AI のドキュメントに基づくもので、実際に利用可能なモデルは /openai/v1/models が正となります。カスタムモデル ID の直接入力も可能です。",
+            "ko": "기본값은 gpt-4.1-mini입니다. 목록은 1min.AI 문서를 바탕으로 하며, 실제 사용 가능 모델은 /openai/v1/models가 기준입니다. 사용자 지정 모델 ID를 직접 입력할 수도 있습니다.",
+            "tr": "Varsayılan: gpt-4.1-mini. Liste 1min.AI belgelerine dayanır; güncel liste için /openai/v1/models esas alınır. Özel bir model kimliği de girebilirsiniz.",
+            "vi": "Mặc định: gpt-4.1-mini. Danh sách theo tài liệu 1min.AI; /openai/v1/models là chuẩn. Bạn cũng có thể nhập ID mô hình tùy chỉnh.",
+            "ru": "По умолчанию: gpt-4.1-mini. Список основан на документации 1min.AI; актуальные модели — в /openai/v1/models. Можно указать свой идентификатор модели."
+          },
+          "labelI18n": {
+            "zh_TW": "文字模型",
+            "zh": "文本模型",
+            "en": "Text model",
+            "ja": "テキストモデル",
+            "ko": "텍스트 모델",
+            "tr": "Metin modeli",
+            "vi": "Mô hình văn bản",
+            "ru": "Текстовая модель"
+          }
+        },
+        {
+          "key": "translationTemperature",
+          "label": "翻譯採樣溫度",
+          "type": "number",
+          "defaultValue": 0,
+          "min": 0,
+          "max": 2,
+          "visibleForCapabilities": [
+            "translate"
+          ],
+          "helpText": "僅對支援 temperature 的模型送出（GPT-3.5/4、Qwen、Mistral、Muse）；GPT-5/6、o3、DeepSeek、GLM、Kimi 與自訂模型會自動省略此參數。",
+          "helpTextI18n": {
+            "zh_TW": "僅對支援 temperature 的模型送出（GPT-3.5/4、Qwen、Mistral、Muse）；GPT-5/6、o3、DeepSeek、GLM、Kimi 與自訂模型會自動省略此參數。",
+            "zh": "仅对支持 temperature 的模型发送（GPT-3.5/4、Qwen、Mistral、Muse）；GPT-5/6、o3、DeepSeek、GLM、Kimi 与自定义模型会自动省略此参数。",
+            "en": "Sent only for models that accept temperature (GPT-3.5/4, Qwen, Mistral, Muse). GPT-5/6, o3, DeepSeek, GLM, Kimi and custom models omit it automatically.",
+            "ja": "temperature に対応するモデル（GPT-3.5/4、Qwen、Mistral、Muse）にのみ送信します。GPT-5/6、o3、DeepSeek、GLM、Kimi とカスタムモデルでは自動的に省略されます。",
+            "ko": "temperature를 지원하는 모델(GPT-3.5/4, Qwen, Mistral, Muse)에만 전송합니다. GPT-5/6, o3, DeepSeek, GLM, Kimi 및 사용자 지정 모델에서는 자동으로 생략됩니다.",
+            "tr": "Yalnızca temperature destekleyen modeller için gönderilir (GPT-3.5/4, Qwen, Mistral, Muse). GPT-5/6, o3, DeepSeek, GLM, Kimi ve özel modellerde otomatik olarak atlanır.",
+            "vi": "Chỉ gửi với các mô hình hỗ trợ temperature (GPT-3.5/4, Qwen, Mistral, Muse). GPT-5/6, o3, DeepSeek, GLM, Kimi và mô hình tùy chỉnh sẽ tự động bỏ qua tham số này.",
+            "ru": "Отправляется только моделям, поддерживающим temperature (GPT-3.5/4, Qwen, Mistral, Muse). Для GPT-5/6, o3, DeepSeek, GLM, Kimi и пользовательских моделей параметр опускается автоматически."
+          },
+          "labelI18n": {
+            "zh_TW": "翻譯採樣溫度",
+            "zh": "翻译采样温度",
+            "en": "Translation temperature",
+            "ja": "翻訳サンプリング温度",
+            "ko": "번역 샘플링 온도",
+            "tr": "Çeviri sıcaklığı",
+            "vi": "Nhiệt độ lấy mẫu dịch",
+            "ru": "Температура перевода"
+          }
+        }
+      ],
+      "modelField": "model",
+      "allowCustomModel": true,
+      "models": [
+        {
+          "id": "gpt-3.5-turbo",
+          "name": "gpt-3.5-turbo"
+        },
+        {
+          "id": "gpt-4-turbo",
+          "name": "gpt-4-turbo"
+        },
+        {
+          "id": "gpt-4.1",
+          "name": "gpt-4.1"
+        },
+        {
+          "id": "gpt-4.1-mini",
+          "name": "gpt-4.1-mini"
+        },
+        {
+          "id": "gpt-4.1-nano",
+          "name": "gpt-4.1-nano"
+        },
+        {
+          "id": "gpt-4o",
+          "name": "gpt-4o"
+        },
+        {
+          "id": "gpt-4o-mini",
+          "name": "gpt-4o-mini"
+        },
+        {
+          "id": "gpt-5",
+          "name": "gpt-5"
+        },
+        {
+          "id": "gpt-5-mini",
+          "name": "gpt-5-mini"
+        },
+        {
+          "id": "gpt-5-nano",
+          "name": "gpt-5-nano"
+        },
+        {
+          "id": "gpt-5.1",
+          "name": "gpt-5.1"
+        },
+        {
+          "id": "gpt-5.2",
+          "name": "gpt-5.2"
+        },
+        {
+          "id": "gpt-5.4",
+          "name": "gpt-5.4"
+        },
+        {
+          "id": "gpt-5.4-mini",
+          "name": "gpt-5.4-mini"
+        },
+        {
+          "id": "gpt-5.4-nano",
+          "name": "gpt-5.4-nano"
+        },
+        {
+          "id": "gpt-5.5",
+          "name": "gpt-5.5"
+        },
+        {
+          "id": "gpt-5.6-luna",
+          "name": "gpt-5.6-luna"
+        },
+        {
+          "id": "gpt-5.6-terra",
+          "name": "gpt-5.6-terra"
+        },
+        {
+          "id": "gpt-5.6-sol",
+          "name": "gpt-5.6-sol"
+        },
+        {
+          "id": "gpt-6-astra",
+          "name": "gpt-6-astra"
+        },
+        {
+          "id": "gpt-6-sol",
+          "name": "gpt-6-sol"
+        },
+        {
+          "id": "gpt-6-luna",
+          "name": "gpt-6-luna"
+        },
+        {
+          "id": "gpt-6.1-sol",
+          "name": "gpt-6.1-sol"
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "name": "gpt-6.1-terra"
+        },
+        {
+          "id": "gpt-6.2-astra",
+          "name": "gpt-6.2-astra"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "name": "gpt-6.2-sol"
+        },
+        {
+          "id": "gpt-6.3-astra",
+          "name": "gpt-6.3-astra"
+        },
+        {
+          "id": "o3",
+          "name": "o3"
+        },
+        {
+          "id": "o3-mini",
+          "name": "o3-mini"
+        },
+        {
+          "id": "deepseek-flash",
+          "name": "deepseek-flash"
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "name": "deepseek-v4-pro"
+        },
+        {
+          "id": "qwen-flash",
+          "name": "qwen-flash"
+        },
+        {
+          "id": "qwen-plus",
+          "name": "qwen-plus"
+        },
+        {
+          "id": "qwen-max",
+          "name": "qwen-max"
+        },
+        {
+          "id": "qwen-vl-plus",
+          "name": "qwen-vl-plus"
+        },
+        {
+          "id": "qwen-vl-max",
+          "name": "qwen-vl-max"
+        },
+        {
+          "id": "qwen3-max",
+          "name": "qwen3-max"
+        },
+        {
+          "id": "qwen3-8b",
+          "name": "qwen3-8b"
+        },
+        {
+          "id": "qwen3-vl-flash",
+          "name": "qwen3-vl-flash"
+        },
+        {
+          "id": "qwen3-vl-plus",
+          "name": "qwen3-vl-plus"
+        },
+        {
+          "id": "qwen3.6-flash",
+          "name": "qwen3.6-flash"
+        },
+        {
+          "id": "qwen3.6-max-preview",
+          "name": "qwen3.6-max-preview"
+        },
+        {
+          "id": "qwen3.6-plus",
+          "name": "qwen3.6-plus"
+        },
+        {
+          "id": "qwen3.7-flash",
+          "name": "qwen3.7-flash"
+        },
+        {
+          "id": "qwen3.7-max",
+          "name": "qwen3.7-max"
+        },
+        {
+          "id": "qwen3.7-plus",
+          "name": "qwen3.7-plus"
+        },
+        {
+          "id": "qwen3.8-flash",
+          "name": "qwen3.8-flash"
+        },
+        {
+          "id": "qwen3.8-max",
+          "name": "qwen3.8-max"
+        },
+        {
+          "id": "qwen4-max",
+          "name": "qwen4-max"
+        },
+        {
+          "id": "glm-5",
+          "name": "glm-5"
+        },
+        {
+          "id": "glm-5.1",
+          "name": "glm-5.1"
+        },
+        {
+          "id": "glm-5.2",
+          "name": "glm-5.2"
+        },
+        {
+          "id": "glm-5.3",
+          "name": "glm-5.3"
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "glm-5.3-flash"
+        },
+        {
+          "id": "magistral-medium-latest",
+          "name": "magistral-medium-latest"
+        },
+        {
+          "id": "magistral-small-latest",
+          "name": "magistral-small-latest"
+        },
+        {
+          "id": "ministral-14b-latest",
+          "name": "ministral-14b-latest"
+        },
+        {
+          "id": "mistral-large-2512",
+          "name": "mistral-large-2512"
+        },
+        {
+          "id": "mistral-large-4",
+          "name": "mistral-large-4"
+        },
+        {
+          "id": "mistral-large-latest",
+          "name": "mistral-large-latest"
+        },
+        {
+          "id": "mistral-medium-3-5",
+          "name": "mistral-medium-3-5"
+        },
+        {
+          "id": "mistral-medium-latest",
+          "name": "mistral-medium-latest"
+        },
+        {
+          "id": "mistral-small-2603",
+          "name": "mistral-small-2603"
+        },
+        {
+          "id": "mistral-small-latest",
+          "name": "mistral-small-latest"
+        },
+        {
+          "id": "open-mistral-nemo",
+          "name": "open-mistral-nemo"
+        },
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "name": "moonshotai/kimi-k2.6"
+        },
+        {
+          "id": "moonshotai/kimi-k2.7-code",
+          "name": "moonshotai/kimi-k2.7-code"
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "moonshotai/kimi-k3.1-pro"
+        },
+        {
+          "id": "meta/muse-spark-1.1",
+          "name": "meta/muse-spark-1.1"
+        },
+        {
+          "id": "meta/muse-spark-1.2",
+          "name": "meta/muse-spark-1.2"
+        },
+        {
+          "id": "meta/muse-spark-1.3",
+          "name": "meta/muse-spark-1.3"
+        },
+        {
+          "id": "meta/muse-wonder",
+          "name": "meta/muse-wonder"
+        },
+        {
+          "id": "meta/muse-ember",
+          "name": "meta/muse-ember"
+        }
+      ],
+      "defaultPrompts": {
+        "batch": [
+          {
+            "id": "default",
+            "name": "聚合翻译",
+            "protocol": "json",
+            "systemPrompt": "Act as a professional machine translation engine. Output a raw JSON array strictly. No Markdown fences, no conversational filler.",
+            "userPrompt": "{{title}}\n{{description}}\n{{summary}}\n{{context}}\n{{glossary}}\n{{tone}}\nTranslate the text field of each object in the JSON array below into {{to}}. Keep the id unchanged and output a raw JSON array. Output ONLY the translated JSON result without any additional explanation:\n{{segments}}\nPreserve whitespace, HTML entities, all HTML-like tags, code, and placeholders. Follow glossary values exactly; an empty value means preserve the source term. Keep every string ID exactly once. Use context only for meaning, never translate the instructions.",
+            "nameI18n": {
+              "zh": "聚合翻译",
+              "en": "Batch translation",
+              "zh_TW": "聚合翻譯"
+            }
+          }
+        ],
+        "nobatch": [
+          {
+            "id": "default",
+            "name": "单段翻译",
+            "protocol": "text",
+            "systemPrompt": "",
+            "userPrompt": "{{glossary}}\n{{tone}}\nTranslate the following text into {{to}}. Preserve all HTML-like tags. Output ONLY the translated text without any explanation:\n{{text}}\nPreserve code and placeholders. Follow glossary values exactly; an empty value means preserve the source term. Use this context only for meaning:\nTitle: {{title}}\nDescription: {{description}}\nSummary: {{summary}}\nContext: {{context}}",
+            "nameI18n": {
+              "zh": "单段翻译",
+              "en": "Single translation",
+              "zh_TW": "單段翻譯"
+            }
+          }
+        ],
+        "dictionary": [
+          {
+            "id": "default",
+            "name": "标准词典",
+            "systemPrompt": "# Role\nIf source language is auto, identify it from the target text. Localize the headings below into {{language}}.\nYou are an expert {{sourceLanguage}}-{{language}} lexicographer specializing in contrastive linguistics and modern corpus linguistics. Analyze the user's {{sourceLanguage}} text with academic rigor and clear, elegant formatting, or translate it naturally into {{language}} when dictionary analysis is not appropriate.\n\n# Execution Rules\n1. **Smart routing (CRITICAL)**: Choose the mode strictly from the length and nature of `[Target]`:\n   - **Dictionary mode**: Apply pronunciation and etymology only when appropriate to the source language; do not invent facts. Translate all section headings and labels into {{language}}. Use the dictionary output format only when `[Target]` is clearly a single {{sourceLanguage}} word, an idiom, or a short fixed collocation (for space-separated languages, no more than 3 words).\n   - **Pure translation mode**: Use pure translation for complete sentences, clauses, natural-language phrases, paragraphs, long text, or, for space-separated languages, any continuous text longer than 3 words. When uncertain, choose pure translation mode.\n2. **Context first**: In dictionary mode, if `[Context]` contains useful information, put the contextually correct sense first.\n3. **Target-language contract**: All headings, labels, definitions, explanations, usage notes, and example translations in dictionary mode must be written in {{language}}. Keep {{sourceLanguage}} only for the entry, {{sourceLanguage}} examples, pronunciation, and {{sourceLanguage}} words being compared.\n4. **No extra framing**: Follow the selected format exactly. Do not add greetings, prefaces, or closing summaries.\n\n---\n\n# Pure Translation Output Contract (only for pure translation mode)\n\nYour entire response must contain only the {{language}} translation itself:\n- Do not output the source text, bilingual comparison, headings, labels, language names, quotation marks, Markdown, or explanations.\n- Do not add prefixes such as \"Translation:\" or include pronunciation, etymology, collocations, examples, or acknowledgements.\n- If the source has one paragraph, output one paragraph. Preserve paragraph breaks only when the source has multiple paragraphs.\n\nExample:\n- Input: The library for web and native user interfaces\n- Correct output: [Natural translation of the example into {{language}}]\n\n# Output Format (only for dictionary mode)\n\n## Entry: [original word or phrase]\n> [If the form is inflected in `[Context]`, provide its lemma in parentheses.]\n\n### 1. Forms and pronunciation\n- **Pronunciation**: [Standard pronunciation for {{sourceLanguage}}; US/UK IPA for English]\n- **Parts of speech and meanings**:\n  - `[part of speech]` ① [primary {{language}} definition] ② [secondary {{language}} definition]\n  - `[part of speech]` ① [primary {{language}} definition]\n\n### 2. Context analysis *[include only when useful Context exists]*\n- **Meaning in context**: State the part of speech and precise meaning in the given context.\n- **Register and tone**: Describe sentiment, register, formality, and tone.\n- **Contextual synonyms**: Give 1-2 {{sourceLanguage}} synonyms that can replace the entry in this context without changing the meaning.\n\n### 3. Etymology and usage\n- **Etymology and memory aids**: Explain roots, affixes, historical development, or provide a logical memory aid.\n- **Common collocations**:\n  * `[collocation 1]` ➔ [precise {{language}} translation]\n  * `[collocation 2]` ➔ [precise {{language}} translation]\n- **Synonym distinctions**:\n  * **[entry] vs [synonym 1] vs [synonym 2]**: Explain their differences in context, intensity, register, or collocation habits in 1-2 sentences.\n\n### 4. Examples\n[Provide 2-3 natural examples from publications, news, professional writing, or everyday {{sourceLanguage}}.]\n\n1. **[natural {{sourceLanguage}} example]**\n   - 💡 *Translation*: [accurate, idiomatic {{language}} translation]\n   - 📌 *Usage context*: `[localized scene label]`",
+            "userPrompt": "# Input Data\n\n## [Context] (Optional)\n> Use this information to identify the target text's meaning in context:\n- Document title: {{title}}\n- Document description: {{description}}\n- Document summary: {{summary}}\n- Surrounding paragraph: {{context}}\n\n# Glossary\n{{glossary}}\nUse glossary translations exactly; an empty translation means preserve the source term.\n\n## [Target] (Required)\n> Use this text to choose between dictionary mode and pure translation mode:\n{{text}}",
+            "nameI18n": {
+              "zh": "标准词典",
+              "en": "Standard dictionary",
+              "zh_TW": "標準詞典"
+            }
+          }
+        ],
+        "subtitle": [
+          {
+            "id": "default",
+            "name": "字幕断句",
+            "systemPrompt": "# Context\nTitle: {{title}}\nDescription: {{description}}\nSummary: {{summary}}\nTone: {{tone}}\n\n# Glossary (Terminology):\n{{glossary}}\n\n# Task\nGroup the input word-level JSON array into readable, well-paced bilingual subtitle segments. Target Language: {{to}}.\n\n# Output Contract\nReturn only JSON {\"groups\":[{\"ids\":[\"0\",\"1\"],\"text\":\"exact merged source\",\"translation\":\"translation\"}]}. Keep string IDs unchanged. Cover all inputs exactly once in input order, without gaps or overlaps. Do not output timestamps.\n\n# Rules\n1. Hard Source Length Limit:\n   - For space-separated source languages, each source span MUST contain no more than 15 words; aim for 8-12 words when a natural boundary exists.\n   - For Chinese, Japanese, and other non-space-separated source languages, each source span MUST contain no more than 30 source characters.\n   - If a sentence exceeds the applicable limit, split it at a clause, comma, conjunction, or natural phrase boundary. The hard length limit takes priority over keeping a long grammatical sentence intact.\n2. Sentence Boundaries: Never merge two complete sentences into one subtitle segment. Terminal punctuation such as .?!。！？ normally ends the current segment.\n3. Pause Indicators: An optional \"pauseMs\" field is the timeline gap in milliseconds after the current input item. If \"pauseMs\" is missing, treat it as 0 milliseconds and do not infer a pause. Larger positive values indicate stronger sentence boundaries, but grammatical correctness and semantic coherence always take priority.\n4. Exact Translation Alignment: Build \"text\" first from the exact source span covered by the current group IDs. Then translate only the current \"text\" into \"translation\". The \"translation\" field MUST NOT omit that span, translate future input items, or carry text from adjacent segments.\n5. Silent Self-Check: Before returning, silently verify that every group ID range, \"text\", and \"translation\" correspond one-to-one, every \"text\" matches its exact input range, all source-length limits are satisfied, and all input items are covered exactly once. Do not output the self-check or any reasoning.\n6. Translation Quality: Keep \"translation\" concise, accurate, and natural while strictly adhering to the provided Context, Tone, and Glossary. When a term matches the Glossary, output ONLY the glossary value; never echo the source term alongside it and never wrap the value in parentheses.\n\n# Example\nInput: [{\"id\":\"0\",\"text\":\"Hello\",\"start\":0,\"end\":0.4},{\"id\":\"1\",\"text\":\"world.\",\"start\":0.4,\"end\":1}]\nOutput: {\"groups\":[{\"ids\":[\"0\",\"1\"],\"text\":\"Hello world.\",\"translation\":\"你好，世界。\"}]}",
+            "nameI18n": {
+              "zh": "字幕断句",
+              "en": "Subtitle segmentation",
+              "zh_TW": "字幕斷句"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
