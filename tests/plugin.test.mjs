@@ -122,22 +122,22 @@ test("四個 handler 與能力宣告一一對應", () => {
   }
 });
 
-test("模型目錄：73 個文件列出模型、允許自訂、預設模型在目錄內", () => {
+test("模型目錄：58 個目前可用的文件列出模型、允許自訂、預設模型在目錄內", () => {
   assert.equal(service.id, "chat-completions");
   assert.equal(service.modelField, "model");
   assert.equal(service.allowCustomModel, true);
-  assert.equal(service.models.length, 73);
-  assert.equal(new Set(service.models.map((m) => m.id)).size, 73);
+  assert.equal(service.models.length, 58);
+  assert.equal(new Set(service.models.map((m) => m.id)).size, 58);
   assert.ok(service.models.every((m) => typeof m.id === "string" && m.id && m.name === m.id));
   const modelSetting = service.settings.find((s) => s.key === "model");
   assert.equal(modelSetting.type, "text");
   assert.equal(modelSetting.required, true);
-  assert.equal(modelSetting.defaultValue, "gpt-4.1-mini");
+  assert.equal(modelSetting.defaultValue, "qwen3.7-flash");
   assert.ok(service.models.some((m) => m.id === modelSetting.defaultValue));
   for (const id of [
-    "gpt-3.5-turbo", "gpt-4o-mini", "gpt-6-luna", "o3-mini",
+    "gpt-4.1-mini", "gpt-4o-mini", "gpt-5.4-nano", "gpt-5.6-sol", "gpt-6-luna", "gpt-6.3-astra",
     "deepseek-flash", "deepseek-v4-pro",
-    "qwen-flash", "qwen4-max",
+    "qwen-flash", "qwen3.7-flash", "qwen3.8-flash", "qwen4-max",
     "glm-5", "glm-5.3-flash",
     "mistral-large-4", "open-mistral-nemo",
     "moonshotai/kimi-k2.6", "moonshotai/kimi-k3.1-pro",
@@ -198,6 +198,8 @@ test("temperature 僅對已知接受此參數的模型家族送出", () => {
   for (const model of TEMP_MODELS_NO) {
     assert.deepEqual(paramsFor(model), {}, model);
   }
+  // 預設模型 qwen3.7-flash 屬於會送出溫度的 Qwen 系列
+  assert.deepEqual(paramsFor("qwen3.7-flash", 0), { temperature: 0 });
   assert.deepEqual(paramsFor("gpt-4o-mini", null), {});
   // 其餘 handler 永不送 temperature
   for (const name of ["chat", "dictionary", "segmentSubtitle"]) {

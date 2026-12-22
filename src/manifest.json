@@ -1,20 +1,20 @@
 {
   "id": "onemin-ai",
   "name": "1min.AI",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 3,
   "freeTier": "quota-limited",
   "icon": "assets/icon.png",
-  "description": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
+  "description": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 qwen3.7-flash（免費無限額度））。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
   "descriptionI18n": {
-    "zh_TW": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
-    "zh": "1min.AI 免费 AI 翻译：通过 1min.AI 的 OpenAI 兼容端点，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文本模型进行网页双语翻译、对话、AI 词典与字幕断句，支持批量与流式输出。不支持图片输入。\n\n**快速开始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 注册并创建 API Key。\n2. 创建服务实例，填入 API Key 并保存（默认模型 gpt-4.1-mini）。\n3. 模型可用性以 [1min.AI 模型列表](https://api.1min.ai/openai/v1/models) 为准。",
-    "en": "1min.AI free AI translation: uses the 1min.AI OpenAI-compatible endpoint with text models from OpenAI GPT, DeepSeek, Qwen, GLM, Mistral and Kimi for bilingual webpage translation, chat, AI dictionary and subtitle segmentation, with batch and streaming support. Image input is not supported.\n\n**Quick start**\n1. Sign up at [app.1min.ai](https://app.1min.ai/) and create an API key.\n2. Add a service instance, paste the API key and save (default model: gpt-4.1-mini).\n3. Check [available models](https://api.1min.ai/openai/v1/models) for the current catalog.",
-    "ja": "1min.AI の無料 AI 翻訳：1min.AI の OpenAI 互換エンドポイントを使い、GPT・DeepSeek・Qwen・GLM・Mistral・Kimi などのテキストモデルでWebページの対訳、チャット、AI 辞書、字幕分割を行います。一括翻訳とストリーミングに対応。画像入力には非対応です。\n\n**クイックスタート**\n1. [app.1min.ai](https://app.1min.ai/) で登録し API キーを作成します。\n2. サービスインスタンスを作成し、API キーを入力して保存します（既定モデル: gpt-4.1-mini）。\n3. 利用可能なモデルは [1min.AI モデル一覧](https://api.1min.ai/openai/v1/models) で確認してください。",
-    "ko": "1min.AI 무료 AI 번역: 1min.AI의 OpenAI 호환 엔드포인트로 GPT, DeepSeek, Qwen, GLM, Mistral, Kimi 등 텍스트 모델을 사용해 웹페이지 이중 언어 번역, 채팅, AI 사전, 자막 분할을 지원합니다. 일괄 번역과 스트리밍을 지원하며 이미지 입력은 지원하지 않습니다.\n\n**빠른 시작**\n1. [app.1min.ai](https://app.1min.ai/)에서 가입하고 API 키를 만드세요.\n2. 서비스 인스턴스를 추가하고 API 키를 입력한 뒤 저장하세요(기본 모델: gpt-4.1-mini).\n3. 사용 가능한 모델은 [1min.AI 모델 목록](https://api.1min.ai/openai/v1/models)에서 확인하세요.",
-    "tr": "1min.AI ücretsiz AI çeviri: 1min.AI'nin OpenAI uyumlu uç noktasıyla GPT, DeepSeek, Qwen, GLM, Mistral ve Kimi metin modellerini kullanarak çift dilli web sayfası çevirisi, sohbet, AI sözlük ve altyazı bölümleme sunar. Toplu çeviri ve akış desteklenir; görsel girişi desteklenmez.\n\n**Hızlı başlangıç**\n1. [app.1min.ai](https://app.1min.ai/) adresinde kaydolun ve bir API anahtarı oluşturun.\n2. Servis örneği ekleyin, API anahtarını yapıştırıp kaydedin (varsayılan model: gpt-4.1-mini).\n3. Güncel model listesi için [1min.AI modelleri](https://api.1min.ai/openai/v1/models) sayfasına bakın.",
-    "vi": "1min.AI dịch AI miễn phí: dùng endpoint tương thích OpenAI của 1min.AI với các mô hình văn bản GPT, DeepSeek, Qwen, GLM, Mistral, Kimi để dịch song ngữ trang web, trò chuyện, từ điển AI và tách phụ đề; hỗ trợ dịch hàng loạt và truyền phát. Không hỗ trợ đầu vào hình ảnh.\n\n**Bắt đầu nhanh**\n1. Đăng ký tại [app.1min.ai](https://app.1min.ai/) và tạo khóa API.\n2. Thêm phiên bản dịch vụ, dán khóa API và lưu (mô hình mặc định: gpt-4.1-mini).\n3. Xem [danh sách mô hình 1min.AI](https://api.1min.ai/openai/v1/models) để biết mô hình khả dụng.",
-    "ru": "Бесплатный AI-перевод 1min.AI: использует OpenAI-совместимый эндпоинт 1min.AI и текстовые модели GPT, DeepSeek, Qwen, GLM, Mistral, Kimi для двуязычного перевода веб-страниц, чата, AI-словаря и сегментации субтитров. Поддерживаются пакетный перевод и потоковый вывод; ввод изображений не поддерживается.\n\n**Быстрый старт**\n1. Зарегистрируйтесь на [app.1min.ai](https://app.1min.ai/) и создайте API-ключ.\n2. Добавьте экземпляр сервиса, вставьте API-ключ и сохраните (модель по умолчанию: gpt-4.1-mini).\n3. Актуальный список моделей смотрите на [странице моделей 1min.AI](https://api.1min.ai/openai/v1/models)."
+    "zh_TW": "1min.AI 免費 AI 翻譯：透過 1min.AI 的 OpenAI 相容端點，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文字模型進行網頁雙語翻譯、對話、AI 詞典與字幕斷句，支援批次與串流輸出。不支援圖片輸入。\n\n**快速開始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 註冊並建立 API Key。\n2. 建立服務實例，貼上 API Key 並儲存（模型預設 qwen3.7-flash（免費無限額度））。\n3. 模型可用性以 [1min.AI 模型清單](https://api.1min.ai/openai/v1/models) 為準。",
+    "zh": "1min.AI 免费 AI 翻译：通过 1min.AI 的 OpenAI 兼容端点，使用 GPT、DeepSeek、Qwen、GLM、Mistral、Kimi 等文本模型进行网页双语翻译、对话、AI 词典与字幕断句，支持批量与流式输出。不支持图片输入。\n\n**快速开始**\n1. 到 [app.1min.ai](https://app.1min.ai/) 注册并创建 API Key。\n2. 创建服务实例，填入 API Key 并保存（默认模型 qwen3.7-flash（免费无限额度））。\n3. 模型可用性以 [1min.AI 模型列表](https://api.1min.ai/openai/v1/models) 为准。",
+    "en": "1min.AI free AI translation: uses the 1min.AI OpenAI-compatible endpoint with text models from OpenAI GPT, DeepSeek, Qwen, GLM, Mistral and Kimi for bilingual webpage translation, chat, AI dictionary and subtitle segmentation, with batch and streaming support. Image input is not supported.\n\n**Quick start**\n1. Sign up at [app.1min.ai](https://app.1min.ai/) and create an API key.\n2. Add a service instance, paste the API key and save (default model: qwen3.7-flash (free/unlimited)).\n3. Check [available models](https://api.1min.ai/openai/v1/models) for the current catalog.",
+    "ja": "1min.AI の無料 AI 翻訳：1min.AI の OpenAI 互換エンドポイントを使い、GPT・DeepSeek・Qwen・GLM・Mistral・Kimi などのテキストモデルでWebページの対訳、チャット、AI 辞書、字幕分割を行います。一括翻訳とストリーミングに対応。画像入力には非対応です。\n\n**クイックスタート**\n1. [app.1min.ai](https://app.1min.ai/) で登録し API キーを作成します。\n2. サービスインスタンスを作成し、API キーを入力して保存します（既定モデル: qwen3.7-flash（無制限無料））。\n3. 利用可能なモデルは [1min.AI モデル一覧](https://api.1min.ai/openai/v1/models) で確認してください。",
+    "ko": "1min.AI 무료 AI 번역: 1min.AI의 OpenAI 호환 엔드포인트로 GPT, DeepSeek, Qwen, GLM, Mistral, Kimi 등 텍스트 모델을 사용해 웹페이지 이중 언어 번역, 채팅, AI 사전, 자막 분할을 지원합니다. 일괄 번역과 스트리밍을 지원하며 이미지 입력은 지원하지 않습니다.\n\n**빠른 시작**\n1. [app.1min.ai](https://app.1min.ai/)에서 가입하고 API 키를 만드세요.\n2. 서비스 인스턴스를 추가하고 API 키를 입력한 뒤 저장하세요(기본 모델: qwen3.7-flash (무료 무제한)).\n3. 사용 가능한 모델은 [1min.AI 모델 목록](https://api.1min.ai/openai/v1/models)에서 확인하세요.",
+    "tr": "1min.AI ücretsiz AI çeviri: 1min.AI'nin OpenAI uyumlu uç noktasıyla GPT, DeepSeek, Qwen, GLM, Mistral ve Kimi metin modellerini kullanarak çift dilli web sayfası çevirisi, sohbet, AI sözlük ve altyazı bölümleme sunar. Toplu çeviri ve akış desteklenir; görsel girişi desteklenmez.\n\n**Hızlı başlangıç**\n1. [app.1min.ai](https://app.1min.ai/) adresinde kaydolun ve bir API anahtarı oluşturun.\n2. Servis örneği ekleyin, API anahtarını yapıştırıp kaydedin (varsayılan model: qwen3.7-flash (ücretsiz/sınırsız)).\n3. Güncel model listesi için [1min.AI modelleri](https://api.1min.ai/openai/v1/models) sayfasına bakın.",
+    "vi": "1min.AI dịch AI miễn phí: dùng endpoint tương thích OpenAI của 1min.AI với các mô hình văn bản GPT, DeepSeek, Qwen, GLM, Mistral, Kimi để dịch song ngữ trang web, trò chuyện, từ điển AI và tách phụ đề; hỗ trợ dịch hàng loạt và truyền phát. Không hỗ trợ đầu vào hình ảnh.\n\n**Bắt đầu nhanh**\n1. Đăng ký tại [app.1min.ai](https://app.1min.ai/) và tạo khóa API.\n2. Thêm phiên bản dịch vụ, dán khóa API và lưu (mô hình mặc định: qwen3.7-flash (miễn phí không giới hạn)).\n3. Xem [danh sách mô hình 1min.AI](https://api.1min.ai/openai/v1/models) để biết mô hình khả dụng.",
+    "ru": "Бесплатный AI-перевод 1min.AI: использует OpenAI-совместимый эндпоинт 1min.AI и текстовые модели GPT, DeepSeek, Qwen, GLM, Mistral, Kimi для двуязычного перевода веб-страниц, чата, AI-словаря и сегментации субтитров. Поддерживаются пакетный перевод и потоковый вывод; ввод изображений не поддерживается.\n\n**Быстрый старт**\n1. Зарегистрируйтесь на [app.1min.ai](https://app.1min.ai/) и создайте API-ключ.\n2. Добавьте экземпляр сервиса, вставьте API-ключ и сохраните (модель по умолчанию: qwen3.7-flash (бесплатно без ограничений)).\n3. Актуальный список моделей смотрите на [странице моделей 1min.AI](https://api.1min.ai/openai/v1/models)."
   },
   "nameI18n": {
     "zh": "1min.AI",
@@ -151,17 +151,17 @@
           "label": "文字模型",
           "type": "text",
           "required": true,
-          "defaultValue": "gpt-4.1-mini",
-          "helpText": "預設 gpt-4.1-mini。清單依 1min.AI 文件整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
+          "defaultValue": "qwen3.7-flash",
+          "helpText": "預設 qwen3.7-flash（1min.AI 目前標示為免費無限額度）。清單依 1min.AI 文件與目前模型目錄整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
           "helpTextI18n": {
-            "zh_TW": "預設 gpt-4.1-mini。清單依 1min.AI 文件整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
-            "zh": "默认 gpt-4.1-mini。列表依据 1min.AI 文档整理，实际可用模型以 /openai/v1/models 为准；也可直接输入自定义模型 ID。",
-            "en": "Default: gpt-4.1-mini. The list follows 1min.AI docs; /openai/v1/models is authoritative. You can also enter a custom model ID.",
-            "ja": "既定は gpt-4.1-mini。一覧は 1min.AI のドキュメントに基づくもので、実際に利用可能なモデルは /openai/v1/models が正となります。カスタムモデル ID の直接入力も可能です。",
-            "ko": "기본값은 gpt-4.1-mini입니다. 목록은 1min.AI 문서를 바탕으로 하며, 실제 사용 가능 모델은 /openai/v1/models가 기준입니다. 사용자 지정 모델 ID를 직접 입력할 수도 있습니다.",
-            "tr": "Varsayılan: gpt-4.1-mini. Liste 1min.AI belgelerine dayanır; güncel liste için /openai/v1/models esas alınır. Özel bir model kimliği de girebilirsiniz.",
-            "vi": "Mặc định: gpt-4.1-mini. Danh sách theo tài liệu 1min.AI; /openai/v1/models là chuẩn. Bạn cũng có thể nhập ID mô hình tùy chỉnh.",
-            "ru": "По умолчанию: gpt-4.1-mini. Список основан на документации 1min.AI; актуальные модели — в /openai/v1/models. Можно указать свой идентификатор модели."
+            "zh_TW": "預設 qwen3.7-flash（1min.AI 目前標示為免費無限額度）。清單依 1min.AI 文件與目前模型目錄整理，實際可用模型以 /openai/v1/models 為準；也可直接輸入自訂模型 ID。",
+            "zh": "默认 qwen3.7-flash（1min.AI 目前标记为免费无限额度）。列表依据 1min.AI 文档与当前模型目录整理，实际可用模型以 /openai/v1/models 为准；也可直接输入自定义模型 ID。",
+            "en": "Default: qwen3.7-flash (currently marked free/unlimited on 1min.AI). The list follows 1min.AI docs and the current model catalog; /openai/v1/models is authoritative. You can also enter a custom model ID.",
+            "ja": "既定は qwen3.7-flash（1min.AI で現在無制限無料として表示）。一覧は 1min.AI のドキュメントと現在のモデルカタログに基づくもので、実際に利用可能なモデルは /openai/v1/models が正となります。カスタムモデル ID の直接入力も可能です。",
+            "ko": "기본값은 qwen3.7-flash입니다(현재 1min.AI에서 무료 무제한으로 표시). 목록은 1min.AI 문서와 현재 모델 카탈로그를 바탕으로 하며, 실제 사용 가능 모델은 /openai/v1/models가 기준입니다. 사용자 지정 모델 ID를 직접 입력할 수도 있습니다.",
+            "tr": "Varsayılan: qwen3.7-flash (1min.AI'de şu anda ücretsiz/sınırsız olarak işaretli). Liste 1min.AI belgelerine ve güncel model kataloğuna dayanır; güncel liste için /openai/v1/models esas alınır. Özel bir model kimliği de girebilirsiniz.",
+            "vi": "Mặc định: qwen3.7-flash (hiện được 1min.AI đánh dấu miễn phí không giới hạn). Danh sách theo tài liệu và danh mục mô hình hiện tại của 1min.AI; /openai/v1/models là chuẩn. Bạn cũng có thể nhập ID mô hình tùy chỉnh.",
+            "ru": "По умолчанию: qwen3.7-flash (сейчас помечена как бесплатная без ограничений на 1min.AI). Список основан на документации и актуальном каталоге моделей 1min.AI; актуальные модели — в /openai/v1/models. Можно указать свой идентификатор модели."
           },
           "labelI18n": {
             "zh_TW": "文字模型",
@@ -211,14 +211,6 @@
       "allowCustomModel": true,
       "models": [
         {
-          "id": "gpt-3.5-turbo",
-          "name": "gpt-3.5-turbo"
-        },
-        {
-          "id": "gpt-4-turbo",
-          "name": "gpt-4-turbo"
-        },
-        {
           "id": "gpt-4.1",
           "name": "gpt-4.1"
         },
@@ -227,28 +219,12 @@
           "name": "gpt-4.1-mini"
         },
         {
-          "id": "gpt-4.1-nano",
-          "name": "gpt-4.1-nano"
-        },
-        {
           "id": "gpt-4o",
           "name": "gpt-4o"
         },
         {
           "id": "gpt-4o-mini",
           "name": "gpt-4o-mini"
-        },
-        {
-          "id": "gpt-5",
-          "name": "gpt-5"
-        },
-        {
-          "id": "gpt-5-mini",
-          "name": "gpt-5-mini"
-        },
-        {
-          "id": "gpt-5-nano",
-          "name": "gpt-5-nano"
         },
         {
           "id": "gpt-5.1",
@@ -319,14 +295,6 @@
           "name": "gpt-6.3-astra"
         },
         {
-          "id": "o3",
-          "name": "o3"
-        },
-        {
-          "id": "o3-mini",
-          "name": "o3-mini"
-        },
-        {
           "id": "deepseek-flash",
           "name": "deepseek-flash"
         },
@@ -347,36 +315,8 @@
           "name": "qwen-max"
         },
         {
-          "id": "qwen-vl-plus",
-          "name": "qwen-vl-plus"
-        },
-        {
-          "id": "qwen-vl-max",
-          "name": "qwen-vl-max"
-        },
-        {
-          "id": "qwen3-max",
-          "name": "qwen3-max"
-        },
-        {
-          "id": "qwen3-8b",
-          "name": "qwen3-8b"
-        },
-        {
-          "id": "qwen3-vl-flash",
-          "name": "qwen3-vl-flash"
-        },
-        {
-          "id": "qwen3-vl-plus",
-          "name": "qwen3-vl-plus"
-        },
-        {
           "id": "qwen3.6-flash",
           "name": "qwen3.6-flash"
-        },
-        {
-          "id": "qwen3.6-max-preview",
-          "name": "qwen3.6-max-preview"
         },
         {
           "id": "qwen3.6-plus",
